@@ -12,6 +12,12 @@
     <priority>0.8</priority>
   </url>
    
+    <url>
+    <loc>https://daras-art.fr/oeuvres/more.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
    <url>
     <loc>https://daras-art.fr/oeuvres/le-grand-repos.html</loc>
     <changefreq>yearly</changefreq>
